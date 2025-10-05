@@ -1,5 +1,5 @@
 import "./BookSection.css";
-import bookingimg from "../media/booking.png";
+import bookingimg from "../media/book.jpg";
 
 import { Link } from "react-router-dom";
 
@@ -8,7 +8,7 @@ export const BookSection = () => {
     <>
       <div className="container2">
         <section className="book" id="book">
-          <h1>Book your tickets now!</h1>
+          <h1>Book Your Tickets</h1>
 
           <div className="row">
             <div className="image">
@@ -16,8 +16,7 @@ export const BookSection = () => {
             </div>
             <div className="box">
               <h2>
-                Book Your tickets
-                <hr />
+                Book Your Tickets
               </h2>
               <p>One step away from your trip! What are you waiting for?</p>
               <Link to="/contact">

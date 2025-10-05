@@ -7,11 +7,11 @@ export const Navbar = () => {
   return (
     <nav>
       <div className="logo">
-        <Link to="/"><span>T</span>rabebo</Link>
-        <p>Travel made easy</p>
+        <Link to="/"><span>T</span>ravel Life</Link>
+        <p>Enjoy to Travel</p>
       </div>
       <input type="checkbox" id="check" />
-      <label for="check" className="checkbtn">
+      <label htmlFor="check" className="checkbtn">
         <i className="fa fa-bars"></i>
       </label>
 

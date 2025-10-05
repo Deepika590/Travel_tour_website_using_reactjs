@@ -1,5 +1,5 @@
 import "./ContInfo.css";
-import contact from "../media/Contact.png";
+import contact from "../media/contact1.jpg";
 import { Link } from "react-router-dom";
 
 export const ContInfo = () => {
@@ -16,7 +16,6 @@ export const ContInfo = () => {
             <div className="box">
               <h2>
                 Contact us
-                <hr />
               </h2>
               <p>Write to us and we will get back to you shortly.</p>
               <Link to="/contact">

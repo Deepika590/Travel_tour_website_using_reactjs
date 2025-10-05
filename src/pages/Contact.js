@@ -1,5 +1,5 @@
 import Form from "../components/Form";
-import contactbg from "../media/contactus.png";
+import contactbg from "../media/contact1.jpg";
 import "./Contact.css";
 
 export const Contact = () => {
@@ -8,14 +8,13 @@ export const Contact = () => {
       <section className="contact" id="contact">
         <h2>
           Contact us for ticket bookings
-          <hr />
         </h2>
         <section className="how" id="how">
-          <div className="contbox"></div>
+          <div className="contbox"></div> 
         </section>
         <div className="row">
           <div className="img">
-            <img src={contactbg} id="contactimg" alt={""} />
+            <img src={contactbg} id="contactimg" alt={""} /> 
           </div>
           <Form />
         </div>
@@ -29,7 +28,7 @@ export const Contact = () => {
         <i className="fas fa-briefcase"></i> 0836-5556765
       </div>
       <div className="callbox">
-        <i className="fas fa-envelope"></i> info.trabebo@gmail.com
+        <i className="fas fa-envelope"></i> travel@gmail.com
       </div>
     </>
   );

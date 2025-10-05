@@ -26,11 +26,11 @@ export const BookForm = () => {
     <>
       <form className="form" onSubmit={handleOnSubmit}>
         <div className="inputbox">
-          <h3>Your Name*</h3>
+          <h3>Your Name</h3>
           <input type="text" placeholder="Name" required name="name" />
         </div>
         <div className="inputbox">
-          <h3>Email Address*</h3>
+          <h3>Email Address</h3>
           <input
             type="email"
             id="email"
@@ -41,7 +41,7 @@ export const BookForm = () => {
           />
         </div>
         <div className="inputbox">
-          <h3>Contact Number*</h3>
+          <h3>Contact Number</h3>
           <input
             type="tel"
             placeholder="Number"
@@ -52,7 +52,7 @@ export const BookForm = () => {
           />
         </div>
         <div className="inputbox">
-          <h3>Enter Your destination*</h3>
+          <h3>Enter Your destination</h3>
           <input
             type="text"
             placeholder="destination"

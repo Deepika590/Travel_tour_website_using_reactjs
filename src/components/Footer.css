@@ -1,9 +1,9 @@
 .footer {
-  background-color: #0f0f0f;
+  background-color:#28536b;
   margin-top: 2rem;
   min-height: 50vh;
   height: auto;
-  color: #fff;
+  color: #f6f0ed;
   font-family: "Urbanist", sans-serif;
 }
 .fbox {
@@ -52,19 +52,19 @@
   padding: 0.2rem;
   border-radius: 5px;
   text-decoration: none;
-  color: #fff;
+  color: #f6f0ed;
 }
 
 .quicklinks ul li a:hover {
-  background-color: #92e3a9;
-  color: #0f0f0f;
+  /* background-color: #7ea8be; */
+  color:#7ea8be;
   transition: 0.1s ease;
 }
 .fa-map-marker-alt {
-  color: #92e3a9;
+  color: #7ea8be;
 }
 #fdiff {
-  color: #92e3a9;
+  color: #7ea8be;
 }
 .follow ul {
   list-style-type: none;
@@ -76,18 +76,18 @@
   padding: 0.5rem;
   border-radius: 5px;
   text-decoration: none;
-  color: #fff;
+  color: #f6f0ed;
 }
 
 #twitter:hover {
   background-color: #00acee;
   transition: 0.2s ease;
-  color: #fff;
+  color: #f6f0ed;
 }
 #facebook:hover {
   background-color: #4267b2;
   transition: 0.2s ease;
-  color: #fff;
+  color: #f6f0ed;
 }
 
 #instagram:hover {

@@ -3,16 +3,16 @@ nav {
   width: 100%;
   z-index: 1;
   display: flex;
-  background-color: rgba(0, 0, 0, 0.9);
+  background-color:#28536b;
   justify-content: space-between;
   align-items: center;
   height: 15vh;
 }
 .fa-bars{
-  color: #fff;
+  color: #f6f0ed;
 }
 .fa-times{
-  color: #fff;
+  color: #f6f0ed;
 }
 nav ul {
   display: flex;
@@ -32,14 +32,14 @@ nav ul li a {
   text-decoration: none;
   padding: 1rem;
   border-radius: 5px;
-  color: #fff;
+  color: #f6f0ed;
   font-size: 1rem;
   letter-spacing: 2px;
   font-family: "Urbanist", sans-serif;
 }
 nav ul li a:hover {
-  background-color: #92e3a9;
-  color: #0f0f0f;
+  /* background-color: #7ea8be; */
+  color: #7ea8be;
   transition: 0.4s ease;
 }
 nav ul ul {
@@ -48,7 +48,8 @@ nav ul ul {
   padding: 0.5rem;
   display: none;
   width: 120%;
-  background-color: #1b1b1b;
+  background-color: #28536b;
+  color:#f6f0ed;
 }
 nav ul ul li {
   text-align: left;
@@ -63,15 +64,15 @@ nav ul li:hover > ul {
   display: block;
 }
 #homeli {
-  color: #92e3a9;
-  background-color: rgba(0, 0, 0, 0);
+  color: #f6f0ed;
+  background-color: #28536b;
 }
 
 .logo {
   padding-left: 1rem;
 }
 .logo a span {
-  color: #92e3a9;
+  color: #7ea8be;
 }
 .logo a {
   display: flex;
@@ -79,11 +80,11 @@ nav ul li:hover > ul {
   text-decoration: none;
   letter-spacing: 2px;
   font-size: 2rem;
-  color: #fff;
+  color: #f6f0ed;
   font-family: "Urbanist", sans-serif;
 }
 .logo p {
-  color: #fff;
+  color: #f6f0ed;
   font-size: 0.7rem;
   word-spacing: 0.2rem;
   padding-left: 1rem;
@@ -94,7 +95,7 @@ nav ul li:hover > ul {
 
 .checkbtn {
   font-size: 30px;
-  color: #92e3a9;
+  color: #f6f0ed;
   cursor: pointer;
   display: none;
 }
@@ -115,7 +116,7 @@ nav ul li:hover > ul {
     padding-right: 20px;
   }
   #homeli {
-    background-color: rgba(0, 0, 0, 0);
+    background-color: #7ea8be;
   }
   #drop {
     display: none;
@@ -127,7 +128,7 @@ nav ul li:hover > ul {
     width: 100%;
     position: absolute;
     z-index: 120;
-    background: #1b1b1b;
+    background: #28536b;
     top: 10vh;
     height: 90vh;
     left: -100%;
@@ -146,9 +147,9 @@ nav ul li:hover > ul {
     margin-top: 20px;
   }
   .list li a:hover {
-    background-color: rgba(0, 0, 0, 0);
+    background-color: #28536b;
     transition: 0.2s ease;
-    color: #92e3a9;
+    color: #f6f0ed;
   }
   .list li a {
     font-size: 1rem;

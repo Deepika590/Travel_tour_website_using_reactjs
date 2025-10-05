@@ -16,98 +16,98 @@ export const Locations = () => {
   const packageInfoRow1 = [
     {
       place: "chennai",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info: "A vibrant city blending historic temples, colonial landmarks, beaches, and rich South Indian culture.",
       img: himachal,
       price: "4000-5000 INR",
     },
     {
       place: "delhi",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info: "The capital of India, Delhi offers a mix of historic monuments, bustling markets, celebrating landmarks.",
       img: goa,
       price: "4000-5000 INR",
     },
     {
       place: "goa",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info:"Famous for its sun-kissed beaches, Portuguese heritage, vibrant nightlife, and water sports.",
       img: kerala,
       price: "4000-5000 INR",
     },
     {
       place: "gujrat",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info:"Known for its cultural heritage, Gir National Park, Rann of Kutch, historic temples, and vibrant festivals.",
       img: rajasthan,
-      price: "4000-5000 INR",
+      price:"4000-5000 INR",
     },
     {
       place: "himachal",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info: "Renowned for its snow-capped mountains, hill stations, adventure sports, and scenic landscapes.",
       img: himachal,
       price: "4000-5000 INR",
     },
-    {
-      place: "jammu",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
-      img: goa,
-      price: "4000-5000 INR",
-    },
+    // {
+    //   place: "jammu",
+    //   info: "",
+    //   img: goa,
+    //   price: "4000-5000 INR",
+    // },
     {
       place: "karnataka",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info: "Famous for its ancient temples, lush hills, wildlife sanctuaries, palaces, and rich cultural heritage.",
       img: kerala,
       price: "4000-5000 INR",
     },
     {
       place: "rajasthan",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info: "Known for its royal palaces, desert forts, vibrant culture, colorful festivals, and the Thar Desert.",
       img: rajasthan,
       price: "4000-5000 INR",
     },
     {
       place: "uttarakhand",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info: "Famous for its Himalayan landscapes, hill stations, pilgrimage sites, rivers, and adventure activities.",
       img: dubai,
       price: "4000-5000 INR",
     },
     {
       place: "dubai",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info: "Renowned for its luxury shopping, iconic skyscrapers, desert adventures, and modern attractions.",
       img: dubai,
       price: "4000-5000 INR",
     },
     {
       place: "europe",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info: "Famous for its historic cities, iconic landmarks, rich culture, diverse cuisine, and scenic landscapes.",
       img: europe,
       price: "4000-5000 INR",
     },
     {
       place: "thailand",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info: "Known for its tropical beaches, ornate temples, vibrant markets, rich culture, and bustling nightlife.",
       img: thailand,
       price: "4000-5000 INR",
     },
     {
       place: "maldives",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
+      info: "Famous for its pristine beaches, crystal-clear waters, luxury resorts, and vibrant marine life.",
       img: maldives,
       price: "4000-5000 INR",
     },
-    {
-      place: "Thailand",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
-      img: thailand,
-      price: "4000-5000 INR",
-    },
-    {
-      place: "Maldives",
-      info: "Lorem ipsum dolor sit amet consectetur adipisicing elit.Praesentium repellat repudiandae iste veritatis cumque vitae!",
-      img: maldives,
-      price: "4000-5000 INR",
-    },
+    // {
+    //   place: "Thailand",
+    //   info: "",
+    //   img: thailand,
+    //   price: "4000-5000 INR",
+    // },
+    // {
+    //   place: "Maldives",
+    //   info: "",
+    //   img: maldives,
+    //   price: "4000-5000 INR",
+    // },
   ];
 
   const [searchField, setSearchField] = useState("");
-  const [places, setPlaces] = useState(packageInfoRow1);
+  const [places] = useState(packageInfoRow1);
   const [filteredPlaces, setFilteredPlaces] = useState(places);
 
   useEffect(() => {
@@ -128,7 +128,6 @@ export const Locations = () => {
         <div className="package-container">
           <h2>
             All Locations
-            <hr />
           </h2>
           <Searchbox handleOnChange={handleOnChange} />
 

@@ -1,6 +1,6 @@
 import "./Home.css";
 import { Link } from "react-router-dom";
-import bgvideo from "../media/evening-bg.mp4";
+import bgvideo from "../media/bgvideo2.mp4";
 import { Services } from "../components/Services";
 import { BookSection } from "../components/BookSection";
 import { PackageSection } from "../components/PackageSection";
@@ -13,11 +13,11 @@ export const Home = () => {
         <section className="home" id="home">
           <div className="content">
             <h3>
-              Begin your <span id="diff">A</span>dventures with us
+              Begin you Adventures with us
             </h3>
             <p>Explore the world with us for the best travel experience</p>
             <Link className="btn" to="/locations">
-              <button className="exp-btn">Explore</button>
+              <button className="exp-btn" >Explore</button>
             </Link>
           </div>
 
@@ -25,18 +25,18 @@ export const Home = () => {
             <video src={bgvideo} id="video-slider" loop autoPlay muted></video>
           </div>
 
-          <div className="info">
+          {/* <div className="info">
             <div className="mail">
               <i className="fas fa-envelope" id="ficons"></i>
               <p>
                 <a href="mailto:info.trabebo@gmail.com">
-                  info.trabebo@gmail.com
+                  travel@gmail.com
                 </a>
               </p>
             </div>
             <div className="socialm">
               <i className="fab fa-instagram" id="ficons"></i>
-              <p>trabebo_1</p>
+              <p>travel_123</p>
             </div>
             <div className="call">
               <i className="fas fa-phone-alt" id="ficons"></i>
@@ -44,7 +44,7 @@ export const Home = () => {
                 <a href="tel:7259987584">+91-7259987584</a>
               </p>
             </div>
-          </div>
+          </div> */}
         </section>
       </div>
       <BookSection />
